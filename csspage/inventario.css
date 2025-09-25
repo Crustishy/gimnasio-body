@@ -1,0 +1,25 @@
+.card img {
+    height: 200px;       /* Tamaño fijo */
+    object-fit: contain; /* Mantiene proporciones sin deformar */
+    margin-top: 10px;
+}
+.card-body {
+    background-color: var(--verde);
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-size: 100%, 100%;
+    background-image: none; 
+}
+
+.carousel-control-prev-icon::after {
+    content: '◀';  
+    font-size: 3rem;
+    color: #000;   
+}
+
+.carousel-control-next-icon::after {
+    content: '▶';  
+    font-size: 3rem;
+    color: #000;  
+}

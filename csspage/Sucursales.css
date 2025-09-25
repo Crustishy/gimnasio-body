@@ -1,0 +1,29 @@
+:root {
+    --blanco: #ffffff;
+    --oscuro: #2e2e2e;
+    --primario: #000;
+    --verde: #68c62a;
+    --grisClaro: #232323;
+}
+h5 {
+    margin-top: 20px;
+    padding-bottom: 2rem;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #fafafa;
+    -webkit-text-stroke: 1px #fafafa;
+}
+.deps {
+    margin-top: 2rem;
+}
+.carousel-item img {
+
+    display: block;         
+    margin: 0 auto;         
+    max-height: 600px;      
+    width: auto;           
+    object-fit: contain;    
+}
+.carousel-control-next-icon {
+    color: var(--verde);
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gimnasio Body Xtreme</title>
+    <link rel="preload" href="csspage/normalyze.css" as="style">
+    <link rel="stylesheet" href="csspage/normalyze.css">
+    <link rel="preload" href="csspage/Inicio.css" as="style">
+    <link href="csspage/Inicio.css" rel="stylesheet">
+    <link rel="stylesheet" href="csspage/Contactanos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fjalla+One&family=Staatliches&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="Inicio.html"><img src="sucursales/Logo.jpg" alt="Logo de gym"></a>
+        </div>
+        
+        <!-- NAVBAR -->
+        <nav class="nav-links">
+            <li><a href="Inicio.html">Inicio</a></li>
+            <li><a href="Sucursales.html">Sucursales</a></li>
+            <li><a href="Inventario.html">Inventario</a></li>
+        </nav>
+        <a href="Contactanos.html" class="btn"><button>Contacto</button></a>
+    </header>
+<body>
+    <form>
+    <h2>Formulario de contacto</h2>
+    <!--SIMPLE INPUTS-->
+        <fieldset>
+            <legend>INFORMACIÓN BÁSICA</legend>
+            <div class="form_input">
+                <label>Nombre Completo
+                    <input type="text" placeholder="Cristopher Vila">
+                </label>
+            </div>
+            <div class="form_input">
+                <label>Email
+                    <input type="email" placeholder="Crisslmrrsuper2@gmail.com">
+                </label>
+            </div>
+            <div class="form_input">
+                <label>Teléfono
+                    <input type="tel" placeholder="70513180">
+                </label>
+            </div>
+        </fieldset>    
+        <!--SELECT & OPTIONS-->
+        <div class="form_input">
+            <label> Tipo de usuario
+            <select name="type-of-user">
+                <option value="user1">Seguidor/a</option>
+                <option value="user2">Otros</option>
+            </select>
+            </label>
+        </div>
+        <!--DATALIST & OPTIONS-->
+        <div class="form_input">
+            <label> Referente
+                <input list="referente" name="referente">
+            <datalist id="referente" name="type-of-user">
+                <option value="Referencia1">Anuncios</option>
+                <option value="Referencia2">un amigo</option>
+            </label>
+        </div>
+        <!--TEXTAREA-->
+        <div class="form_input">
+            <label>Mensajes
+                <textarea rows="8" placeholder="Deja tu  mensaje..."></textarea>
+            </label>
+        </div>
+        <!--Checkbox-->
+        <div class="form_input">
+            <label>Acepto los <a href="#" target="blank">tériminos y condiciones</a>
+                <input type="checkbox" class="checkbox">
+            </label>
+        </div>
+        <div class="alinear-derecha flex">
+            <input class="boton w-sm-100" type="submit" value="Enviar">
+</div>
+    </form>
+    <!-- Sección de marcas -->
+<section class="brands-section py-5">
+    <div class="container text-center">
+    <h2 class="marcas">
+        <span class="fw-bold">LAS MARCAS</span> QUE TANTO TE GUSTAN
+    </h2>
+    
+    <div class="row justify-content-center align-items-center">
+        <div class="col-6 col-md-3 mb-4">
+        <img src="marcas/creatina.webp" class="img-fluid brand-logo" alt="Marca 1">
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+        <img src="marcas/proteína.webp" class="img-fluid brand-logo" alt="Marca 2">
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+        <img src="marcas/pre.webp" class="img-fluid brand-logo" alt="Marca 3">
+        </div>
+        <div class="col-6 col-md-3 mb-4">
+        <img src="marcas/mass phorm.webp" class="img-fluid brand-logo" alt="Marca 4">
+        </div>
+    </div>
+    </div>
+</section>
+</body>
+    <footer class="footer">
+        <p>Todos los derechos reservados. Gimnasio Body Xtreme</p>
+    </footer>
+</body>
+</html>
